@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:05:14Z",
+  "updated_at": "2026-12-01T08:05:14Z",
   "slot_hours": 168,
   "slot_idx": 5,
   "week": 6,
@@ -96,11 +96,11 @@
     }
   },
   "featured_recipe": {
-    "cuisine": "American",
-    "image_url": "https://natashaskitchen.com/wp-content/uploads/2026/09/Apple-Galette-SQ.jpg",
-    "recipe_url": "https://natashaskitchen.com/apple-galette",
-    "site_name": "Natasha's Kitchen",
-    "title": "This Apple Galette is Easier than Pie 🍎",
-    "url": "https://natashaskitchen.com/apple-galette/"
+    "cuisine": "Comfort Food",
+    "image_url": "https://updatedrecipes.com/wp-content/uploads/2026/10/creamy-garlic-shrimp-manicotti-featured-image.webp",
+    "recipe_url": "https://updatedrecipes.com/creamy-garlic-shrimp-manicotti/",
+    "site_name": "Updated Recipes",
+    "title": "Creamy Garlic Shrimp Manicotti",
+    "url": "https://updatedrecipes.com/creamy-garlic-shrimp-manicotti/"
   }
 }
