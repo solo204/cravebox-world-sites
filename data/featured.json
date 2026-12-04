@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T08:05:17Z",
+  "updated_at": "2026-12-04T00:18:00Z",
   "slot_hours": 168,
   "slot_idx": 5,
   "week": 6,
@@ -96,11 +96,11 @@
     }
   },
   "featured_recipe": {
-    "cuisine": "Healthy",
-    "image_url": "https://downshiftology.com/wp-content/uploads/2026/08/Mississippi-Pot-Roast-main.jpg",
-    "recipe_url": "https://downshiftology.com/recipes/slow-cooker-mississippi-pot-roast/",
-    "site_name": "Downshiftology",
-    "title": "Slow Cooker Mississippi Pot Roast",
-    "url": "https://downshiftology.com/recipes/slow-cooker-mississippi-pot-roast/"
+    "cuisine": "Comfort Food",
+    "image_url": "https://updatedrecipes.com/wp-content/uploads/2026/10/crispy-cod-strips-tartar-sauce-featured-image.webp",
+    "recipe_url": "https://updatedrecipes.com/crispy-cod-strips-tartar-sauce/",
+    "site_name": "Updated Recipes",
+    "title": "Crispy Cod Strips with Homemade Tartar Sauce",
+    "url": "https://updatedrecipes.com/crispy-cod-strips-tartar-sauce/"
   }
 }
