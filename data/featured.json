@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:05:12Z",
+  "updated_at": "2026-12-05T06:41:42Z",
   "slot_hours": 168,
   "slot_idx": 5,
   "week": 6,
@@ -96,11 +96,11 @@
     }
   },
   "featured_recipe": {
-    "cuisine": "Comfort Food",
-    "image_url": "https://updatedrecipes.com/wp-content/uploads/2026/10/crispy-cod-strips-tartar-sauce-featured-image.webp",
-    "recipe_url": "https://updatedrecipes.com/crispy-cod-strips-tartar-sauce/",
-    "site_name": "Updated Recipes",
-    "title": "Crispy Cod Strips with Homemade Tartar Sauce",
-    "url": "https://updatedrecipes.com/crispy-cod-strips-tartar-sauce/"
+    "cuisine": "Healthy",
+    "image_url": "https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2026/08/Fall-Roasted-Vegetables-main.jpg",
+    "recipe_url": "https://downshiftology.com/recipes/fall-roasted-vegetables/",
+    "site_name": "Downshiftology",
+    "title": "Fall Roasted Vegetables",
+    "url": "https://downshiftology.com/recipes/fall-roasted-vegetables/"
   }
 }
