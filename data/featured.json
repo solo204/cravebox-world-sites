@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:05:22Z",
+  "updated_at": "2026-12-07T06:57:34Z",
   "slot_hours": 168,
   "slot_idx": 6,
   "week": 7,
@@ -106,13 +106,13 @@
     }
   },
   "featured_recipe": {
-    "title": "Authentic Thai Laab - Just Like in Thailand! (Laab Moo)",
-    "url": "https://hot-thai-kitchen.com/laab-moo/",
-    "recipe_url": "https://hot-thai-kitchen.com/laab-moo/",
-    "image_url": "https://hot-thai-kitchen.com/wp-content/uploads/2026/09/Laab-moo-blog-pa-version.jpg",
-    "site_name": "Hot Thai Kitchen",
-    "site_url": "https://hot-thai-kitchen.com",
-    "cuisine": "Thai",
-    "published_at": "Fri, 25 Sep 2026 13:00:00 +0000"
+    "title": "Thin and Crisp Zucchini Scarpaccia",
+    "url": "https://alexandracooks.com/2026/08/21/thin-and-crisp-zucchini-scarpaccia/",
+    "recipe_url": "https://alexandracooks.com/2026/08/21/thin-and-crisp-zucchini-scarpaccia/",
+    "image_url": "https://alexandracooks.com/wp-content/uploads/2026/08/scarpaccia_GD.jpg",
+    "site_name": "Alexandra Cooks",
+    "site_url": "https://alexandracooks.com",
+    "cuisine": "Italian-Inspired",
+    "published_at": "Sat, 22 Aug 2026 01:39:43 +0000"
   }
 }
