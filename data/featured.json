@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:05:12Z",
+  "updated_at": "2026-12-08T08:05:25Z",
   "slot_hours": 168,
   "slot_idx": 6,
   "week": 7,
@@ -106,13 +106,11 @@
     }
   },
   "featured_recipe": {
-    "title": "Thin and Crisp Zucchini Scarpaccia",
-    "url": "https://alexandracooks.com/2026/08/21/thin-and-crisp-zucchini-scarpaccia/",
-    "recipe_url": "https://alexandracooks.com/2026/08/21/thin-and-crisp-zucchini-scarpaccia/",
-    "image_url": "https://alexandracooks.com/wp-content/uploads/2026/08/scarpaccia_GD.jpg",
-    "site_name": "Alexandra Cooks",
-    "site_url": "https://alexandracooks.com",
-    "cuisine": "Italian-Inspired",
-    "published_at": "Sat, 22 Aug 2026 01:39:43 +0000"
+    "cuisine": "Italian",
+    "image_url": "https://italianfoodforever.com/wp-content/uploads/2011/11/squashsausagepasta6_1-1.jpg",
+    "recipe_url": "https://italianfoodforever.com/2026/09/spaghetti-with-sausage-squash/",
+    "site_name": "Italian Food Forever",
+    "title": "Spaghetti With Sausage & Butternut Squash",
+    "url": "https://italianfoodforever.com/2026/09/spaghetti-with-sausage-squash/"
   }
 }
