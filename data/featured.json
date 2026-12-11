@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T13:38:32Z",
+  "updated_at": "2026-12-11T08:05:13Z",
   "slot_hours": 168,
   "slot_idx": 6,
   "week": 7,
@@ -106,11 +106,13 @@
     }
   },
   "featured_recipe": {
-    "cuisine": "Malaysian",
-    "image_url": "https://woonheng.com/wp-content/uploads/2023/01/Vegan-Yu-Xiang-Rou-Si-6702-e1673017934796.jpg",
-    "recipe_url": "https://woonheng.com/vegan-yu-xiang-shredded-pork/?utm_source=rss&utm_medium=rss&utm_campaign=vegan-yu-xiang-shredded-pork",
-    "site_name": "WoonHeng",
-    "title": "Vegan Yu Xiang Rou Si – Fish Fragrant Shredded ‘Pork’",
-    "url": "https://woonheng.com/vegan-yu-xiang-shredded-pork/?utm_source=rss&utm_medium=rss&utm_campaign=vegan-yu-xiang-shredded-pork"
+    "title": "Simple Summery Frittata with Sweet Corn & Chorizo",
+    "url": "https://alexandracooks.com/2026/08/08/simple-summery-frittata-with-sweet-corn-chorizo/",
+    "recipe_url": "https://alexandracooks.com/2026/08/08/simple-summery-frittata-with-sweet-corn-chorizo/",
+    "image_url": "https://alexandracooks.com/wp-content/uploads/2026/08/platedfrittata_ak.jpg",
+    "site_name": "Alexandra Cooks",
+    "site_url": "https://alexandracooks.com",
+    "cuisine": "Italian-Inspired",
+    "published_at": "Sat, 08 Aug 2026 11:13:11 +0000"
   }
 }
