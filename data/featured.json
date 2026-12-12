@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:09:11Z",
+  "updated_at": "2026-12-12T08:05:18Z",
   "slot_hours": 168,
   "slot_idx": 6,
   "week": 7,
@@ -106,13 +106,13 @@
     }
   },
   "featured_recipe": {
-    "title": "Simple Summery Frittata with Sweet Corn & Chorizo",
-    "url": "https://alexandracooks.com/2026/08/08/simple-summery-frittata-with-sweet-corn-chorizo/",
-    "recipe_url": "https://alexandracooks.com/2026/08/08/simple-summery-frittata-with-sweet-corn-chorizo/",
-    "image_url": "https://alexandracooks.com/wp-content/uploads/2026/08/platedfrittata_ak.jpg",
-    "site_name": "Alexandra Cooks",
-    "site_url": "https://alexandracooks.com",
-    "cuisine": "Italian-Inspired",
-    "published_at": "Sat, 08 Aug 2026 11:13:11 +0000"
+    "title": "Spiced Butternut Squash & Hazelnut Muffins",
+    "url": "https://italianfoodforever.com/2026/10/spiced-butternut-squash-hazelnut-muffins/",
+    "recipe_url": "https://italianfoodforever.com/2026/10/spiced-butternut-squash-hazelnut-muffins/",
+    "image_url": "https://italianfoodforever.com/wp-content/uploads/2019/10/pumpkinmuffinstop.jpg",
+    "site_name": "Italian Food Forever",
+    "site_url": "https://www.italianfoodforever.com",
+    "cuisine": "Italian",
+    "published_at": "Mon, 05 Oct 2026 11:00:00 +0000"
   }
 }
