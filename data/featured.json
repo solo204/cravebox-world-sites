@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:18:20Z",
+  "updated_at": "2026-12-14T08:05:18Z",
   "slot_hours": 168,
   "slot_idx": 7,
   "week": 8,
@@ -110,13 +110,13 @@
     }
   },
   "featured_recipe": {
-    "title": "Cemitas Poblanas (Mexican Cemita Sandwich)",
-    "url": "https://www.isabeleats.com/cemitas-poblanas/",
-    "recipe_url": "https://www.isabeleats.com/cemitas-poblanas/",
-    "image_url": "https://www.isabeleats.com/wp-content/uploads/2026/09/cemitas-poblanas-small-5-400x600.jpg",
-    "site_name": "Isabel Eats",
-    "site_url": "https://www.isabeleats.com",
-    "cuisine": "Mexican",
-    "published_at": "Wed, 30 Sep 2026 07:00:00 +0000"
+    "cuisine": "Baking",
+    "image_url": "https://www.thecookierookie.com/wp-content/uploads/2026/09/crockpot-potato-soup-1-17.jpg",
+    "published_at": "Wed, 23 Sep 2026 13:30:00 +0000",
+    "recipe_url": "https://www.thecookierookie.com/slow-cooker-skinny-loaded-potato-soup/",
+    "site_name": "The Cookie Rookie",
+    "site_url": "https://www.thecookierookie.com",
+    "title": "Crockpot Potato Soup",
+    "url": "https://www.thecookierookie.com/slow-cooker-skinny-loaded-potato-soup/"
   }
 }
