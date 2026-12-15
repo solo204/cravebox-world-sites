@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:04:11Z",
+  "updated_at": "2026-12-15T08:05:14Z",
   "slot_hours": 168,
   "slot_idx": 7,
   "week": 8,
@@ -110,13 +110,13 @@
     }
   },
   "featured_recipe": {
-    "cuisine": "Baking",
-    "image_url": "https://www.thecookierookie.com/wp-content/uploads/2026/09/crockpot-potato-soup-1-17.jpg",
-    "published_at": "Wed, 23 Sep 2026 13:30:00 +0000",
-    "recipe_url": "https://www.thecookierookie.com/slow-cooker-skinny-loaded-potato-soup/",
-    "site_name": "The Cookie Rookie",
-    "site_url": "https://www.thecookierookie.com",
-    "title": "Crockpot Potato Soup",
-    "url": "https://www.thecookierookie.com/slow-cooker-skinny-loaded-potato-soup/"
+    "cuisine": "Malaysian",
+    "image_url": "https://rasamalaysia.com/wp-content/uploads/2026/09/crab-fried-rice-2-2026.jpg",
+    "published_at": "Thu, 24 Sep 2026 03:16:23 +0000",
+    "recipe_url": "https://rasamalaysia.com/crab-fried-rice-recipe/",
+    "site_name": "Rasa Malaysia",
+    "site_url": "https://rasamalaysia.com",
+    "title": "Crab Fried Rice",
+    "url": "https://rasamalaysia.com/crab-fried-rice-recipe/"
   }
 }
