@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:53:44Z",
+  "updated_at": "2026-12-16T08:05:12Z",
   "slot_hours": 168,
   "slot_idx": 7,
   "week": 8,
@@ -110,13 +110,13 @@
     }
   },
   "featured_recipe": {
-    "cuisine": "Malaysian",
-    "image_url": "https://rasamalaysia.com/wp-content/uploads/2026/09/crab-fried-rice-2-2026.jpg",
-    "published_at": "Thu, 24 Sep 2026 03:16:23 +0000",
-    "recipe_url": "https://rasamalaysia.com/crab-fried-rice-recipe/",
-    "site_name": "Rasa Malaysia",
-    "site_url": "https://rasamalaysia.com",
-    "title": "Crab Fried Rice",
-    "url": "https://rasamalaysia.com/crab-fried-rice-recipe/"
+    "cuisine": "Mexican",
+    "image_url": "https://www.isabeleats.com/wp-content/uploads/2021/02/pollo-en-chipotle-small-3-400x600.jpg",
+    "published_at": "Mon, 17 Aug 2026 20:07:27 +0000",
+    "recipe_url": "https://www.isabeleats.com/pollo-en-chipotle/",
+    "site_name": "Isabel Eats",
+    "site_url": "https://www.isabeleats.com",
+    "title": "Pollo en Crema de Chipotle",
+    "url": "https://www.isabeleats.com/pollo-en-chipotle/"
   }
 }
