@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:20:45Z",
+  "updated_at": "2026-12-17T05:03:35Z",
   "slot_hours": 168,
   "slot_idx": 7,
   "week": 8,
@@ -110,13 +110,13 @@
     }
   },
   "featured_recipe": {
-    "cuisine": "Mexican",
-    "image_url": "https://www.isabeleats.com/wp-content/uploads/2021/02/pollo-en-chipotle-small-3-400x600.jpg",
-    "published_at": "Mon, 17 Aug 2026 20:07:27 +0000",
-    "recipe_url": "https://www.isabeleats.com/pollo-en-chipotle/",
-    "site_name": "Isabel Eats",
-    "site_url": "https://www.isabeleats.com",
-    "title": "Pollo en Crema de Chipotle",
-    "url": "https://www.isabeleats.com/pollo-en-chipotle/"
+    "cuisine": "Filipino",
+    "image_url": "https://panlasangpinoy.com/wp-content/uploads/2026/08/Eggplant-adobo-339x500.jpg",
+    "published_at": "Fri, 14 Aug 2026 00:36:59 +0000",
+    "recipe_url": "https://panlasangpinoy.com/adobong-talong-eggplant-adobo-recipe/",
+    "site_name": "Panlasang Pinoy",
+    "site_url": "https://panlasangpinoy.com",
+    "title": "Eggplant Adobo Recipe (Adobong Talong)",
+    "url": "https://panlasangpinoy.com/adobong-talong-eggplant-adobo-recipe/"
   }
 }
