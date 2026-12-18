@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:05:47Z",
+  "updated_at": "2026-12-18T04:30:23Z",
   "slot_hours": 168,
   "slot_idx": 7,
   "week": 8,
@@ -110,13 +110,13 @@
     }
   },
   "featured_recipe": {
-    "cuisine": "Filipino",
-    "image_url": "https://panlasangpinoy.com/wp-content/uploads/2026/08/Eggplant-adobo-339x500.jpg",
-    "published_at": "Fri, 14 Aug 2026 00:36:59 +0000",
-    "recipe_url": "https://panlasangpinoy.com/adobong-talong-eggplant-adobo-recipe/",
-    "site_name": "Panlasang Pinoy",
-    "site_url": "https://panlasangpinoy.com",
-    "title": "Eggplant Adobo Recipe (Adobong Talong)",
-    "url": "https://panlasangpinoy.com/adobong-talong-eggplant-adobo-recipe/"
+    "title": "Crockpot Chicken and Dumplings",
+    "url": "https://www.thecookierookie.com/crockpot-chicken-and-dumplings-recipe/",
+    "recipe_url": "https://www.thecookierookie.com/crockpot-chicken-and-dumplings-recipe/",
+    "image_url": "https://www.thecookierookie.com/wp-content/uploads/2026/10/crockpot-chicken-and-dumplings-1-14.jpg",
+    "site_name": "The Cookie Rookie",
+    "site_url": "https://www.thecookierookie.com",
+    "cuisine": "Baking",
+    "published_at": "Wed, 07 Oct 2026 13:30:00 +0000"
   }
 }
