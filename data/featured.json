@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:05:17Z",
+  "updated_at": "2026-12-22T05:56:11Z",
   "slot_hours": 168,
   "slot_idx": 8,
   "week": 9,
@@ -110,13 +110,13 @@
     }
   },
   "featured_recipe": {
-    "title": "Baked Feta Pasta recipe",
-    "url": "https://www.mygreekdish.com/recipe/baked-feta-pasta-recipe/",
-    "recipe_url": "https://www.mygreekdish.com/recipe/baked-feta-pasta-recipe/",
-    "image_url": "https://www.mygreekdish.com/wp-content/uploads/2024/06/Baked-Feta-Pasta-recipe.jpeg",
-    "site_name": "My Greek Dish",
-    "site_url": "https://www.mygreekdish.com",
-    "cuisine": "Greek",
-    "published_at": "Wed, 16 Oct 2024 23:15:14 +0000"
+    "title": "Chicken Rasta Pasta Recipe",
+    "url": "https://caribbeanpot.com/chicken-rasta-pasta-recipe/",
+    "recipe_url": "https://caribbeanpot.com/chicken-rasta-pasta-recipe/",
+    "image_url": "https://caribbeanpot.com/wp-content/uploads/2026/10/chicken-rasta-pasta-14.jpg",
+    "site_name": "Caribbean Pot",
+    "site_url": "https://www.caribbeanpot.com",
+    "cuisine": "Caribbean",
+    "published_at": "Mon, 05 Oct 2026 16:41:38 +0000"
   }
 }
