@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:05:34Z",
+  "updated_at": "2026-12-23T05:16:08Z",
   "slot_hours": 168,
   "slot_idx": 8,
   "week": 9,
@@ -110,13 +110,13 @@
     }
   },
   "featured_recipe": {
-    "title": "Chicken Rasta Pasta Recipe",
-    "url": "https://caribbeanpot.com/chicken-rasta-pasta-recipe/",
-    "recipe_url": "https://caribbeanpot.com/chicken-rasta-pasta-recipe/",
-    "image_url": "https://caribbeanpot.com/wp-content/uploads/2026/10/chicken-rasta-pasta-14.jpg",
-    "site_name": "Caribbean Pot",
-    "site_url": "https://www.caribbeanpot.com",
-    "cuisine": "Caribbean",
-    "published_at": "Mon, 05 Oct 2026 16:41:38 +0000"
+    "title": "One-Pan Spanish Chicken Pasta | One of the Most Underrated Pasta Recipes",
+    "url": "https://spainonafork.com/one-pan-spanish-chicken-pasta-recipe/",
+    "recipe_url": "https://spainonafork.com/one-pan-spanish-chicken-pasta-recipe/",
+    "image_url": "https://i0.wp.com/spainonafork.com/wp-content/uploads/2026/10/DSC_0637-1-11.png?fit=750%2C750&ssl=1",
+    "site_name": "Spain on a Fork",
+    "site_url": "https://www.spainonafork.com",
+    "cuisine": "Spanish",
+    "published_at": "Fri, 09 Oct 2026 14:00:43 +0000"
   }
 }
