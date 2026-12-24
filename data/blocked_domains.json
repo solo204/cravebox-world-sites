@@ -1,5 +1,5 @@
 {
-  "cost_estimates_enabled": false,
+  "cost_estimates_enabled": true,
   "paywall_domains": [
     "nytimes.com",
     "cooking.nytimes.com",
