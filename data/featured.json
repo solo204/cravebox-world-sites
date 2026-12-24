@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:05:16Z",
+  "updated_at": "2026-12-24T05:21:43Z",
   "slot_hours": 168,
   "slot_idx": 8,
   "week": 9,
@@ -110,13 +110,13 @@
     }
   },
   "featured_recipe": {
-    "title": "One-Pan Spanish Chicken Pasta | One of the Most Underrated Pasta Recipes",
-    "url": "https://spainonafork.com/one-pan-spanish-chicken-pasta-recipe/",
-    "recipe_url": "https://spainonafork.com/one-pan-spanish-chicken-pasta-recipe/",
-    "image_url": "https://i0.wp.com/spainonafork.com/wp-content/uploads/2026/10/DSC_0637-1-11.png?fit=750%2C750&ssl=1",
-    "site_name": "Spain on a Fork",
-    "site_url": "https://www.spainonafork.com",
-    "cuisine": "Spanish",
-    "published_at": "Fri, 09 Oct 2026 14:00:43 +0000"
+    "title": "Apple Crumble Bars",
+    "url": "https://www.oliviascuisine.com/apple-crumble-bars/",
+    "recipe_url": "https://www.oliviascuisine.com/apple-crumble-bars/",
+    "image_url": "https://www.oliviascuisine.com/wp-content/uploads/2026/10/apple-honey-crumble-bars-300x375.jpg",
+    "site_name": "Olivia's Cuisine",
+    "site_url": "https://www.oliviascuisine.com",
+    "cuisine": "Brazilian",
+    "published_at": "Thu, 08 Oct 2026 17:16:14 +0000"
   }
 }
