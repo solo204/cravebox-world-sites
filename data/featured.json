@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:05:20Z",
+  "updated_at": "2026-12-25T05:04:34Z",
   "slot_hours": 168,
   "slot_idx": 8,
   "week": 9,
@@ -110,13 +110,13 @@
     }
   },
   "featured_recipe": {
-    "title": "Apple Crumble Bars",
-    "url": "https://www.oliviascuisine.com/apple-crumble-bars/",
-    "recipe_url": "https://www.oliviascuisine.com/apple-crumble-bars/",
-    "image_url": "https://www.oliviascuisine.com/wp-content/uploads/2026/10/apple-honey-crumble-bars-300x375.jpg",
-    "site_name": "Olivia's Cuisine",
-    "site_url": "https://www.oliviascuisine.com",
-    "cuisine": "Brazilian",
-    "published_at": "Thu, 08 Oct 2026 17:16:14 +0000"
+    "title": "Greek Lemon Chicken Soup with Orzo (Avgolemono)",
+    "url": "https://www.mygreekdish.com/recipe/greek-lemon-chicken-soup-with-orzo-avgolemono/",
+    "recipe_url": "https://www.mygreekdish.com/recipe/greek-lemon-chicken-soup-with-orzo-avgolemono/",
+    "image_url": "https://www.mygreekdish.com/wp-content/uploads/2023/11/Greek-Lemon-Chicken-Soup-with-Orzo-Avgolemono.jpeg",
+    "site_name": "My Greek Dish",
+    "site_url": "https://www.mygreekdish.com",
+    "cuisine": "Greek",
+    "published_at": "Fri, 03 Nov 2023 18:35:34 +0000"
   }
 }
