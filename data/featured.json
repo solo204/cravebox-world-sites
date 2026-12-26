@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:05:18Z",
+  "updated_at": "2026-12-26T05:02:48Z",
   "slot_hours": 168,
   "slot_idx": 8,
   "week": 9,
@@ -110,13 +110,13 @@
     }
   },
   "featured_recipe": {
-    "title": "Greek Lemon Chicken Soup with Orzo (Avgolemono)",
-    "url": "https://www.mygreekdish.com/recipe/greek-lemon-chicken-soup-with-orzo-avgolemono/",
-    "recipe_url": "https://www.mygreekdish.com/recipe/greek-lemon-chicken-soup-with-orzo-avgolemono/",
-    "image_url": "https://www.mygreekdish.com/wp-content/uploads/2023/11/Greek-Lemon-Chicken-Soup-with-Orzo-Avgolemono.jpeg",
-    "site_name": "My Greek Dish",
-    "site_url": "https://www.mygreekdish.com",
-    "cuisine": "Greek",
-    "published_at": "Fri, 03 Nov 2023 18:35:34 +0000"
+    "title": "Easy Comforting Roasted Butternut and Carrot Soup",
+    "url": "https://caribbeanpot.com/easy-comforting-roasted-butternut-and-carrot-soup/",
+    "recipe_url": "https://caribbeanpot.com/easy-comforting-roasted-butternut-and-carrot-soup/",
+    "image_url": "https://caribbeanpot.com/wp-content/uploads/2026/09/roasted-butternut-squash-and-carrot-soup-1.jpeg",
+    "site_name": "Caribbean Pot",
+    "site_url": "https://www.caribbeanpot.com",
+    "cuisine": "Caribbean",
+    "published_at": "Tue, 29 Sep 2026 21:35:57 +0000"
   }
 }
