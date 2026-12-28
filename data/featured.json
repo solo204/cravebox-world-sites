@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:05:25Z",
+  "updated_at": "2026-12-28T05:19:20Z",
   "slot_hours": 168,
   "slot_idx": 9,
   "week": 10,
@@ -108,13 +108,13 @@
     }
   },
   "featured_recipe": {
-    "title": "Butternut Squash Soup with Red Lentils",
-    "url": "https://www.101cookbooks.com/butternut-squash-soup/",
-    "recipe_url": "https://www.101cookbooks.com/butternut-squash-soup/",
-    "image_url": "https://images.101cookbooks.com/BUTTERNUT-SQUASH-SOUP-h.jpg?w=680",
-    "site_name": "101 Cookbooks",
-    "site_url": "https://www.101cookbooks.com",
-    "cuisine": "Vegetarian",
-    "published_at": "Tue, 22 Sep 2026 18:33:42 +0000"
+    "title": "Baked Eggplant Tikka Masala",
+    "url": "https://www.feastingathome.com/baked-eggplant-tikka-masala/",
+    "recipe_url": "https://www.feastingathome.com/baked-eggplant-tikka-masala/",
+    "image_url": "https://www.feastingathome.com/wp-content/uploads/2026/09/Eggplant-Tikka-Masala-13-768x1152.jpg",
+    "site_name": "Feasting at Home",
+    "site_url": "https://www.feastingathome.com",
+    "cuisine": "Global",
+    "published_at": "Tue, 06 Oct 2026 15:30:20 +0000"
   }
 }
