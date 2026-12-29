@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:05:16Z",
+  "updated_at": "2026-12-29T06:23:52Z",
   "slot_hours": 168,
   "slot_idx": 9,
   "week": 10,
@@ -108,13 +108,11 @@
     }
   },
   "featured_recipe": {
-    "title": "Baked Eggplant Tikka Masala",
-    "url": "https://www.feastingathome.com/baked-eggplant-tikka-masala/",
-    "recipe_url": "https://www.feastingathome.com/baked-eggplant-tikka-masala/",
-    "image_url": "https://www.feastingathome.com/wp-content/uploads/2026/09/Eggplant-Tikka-Masala-13-768x1152.jpg",
-    "site_name": "Feasting at Home",
-    "site_url": "https://www.feastingathome.com",
-    "cuisine": "Global",
-    "published_at": "Tue, 06 Oct 2026 15:30:20 +0000"
+    "cuisine": "American",
+    "image_url": "https://i0.wp.com/smittenkitchen.com/wp-content/uploads/2026/06/strawberry-chiffon-shortcake-perfected-19-scaled.jpg?fit=640%2C427&amp;quality=89&amp;ssl=1",
+    "recipe_url": "https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfected/",
+    "site_name": "Smitten Kitchen",
+    "title": "strawberry chiffon shortcake, perfected",
+    "url": "https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfected/"
   }
 }
