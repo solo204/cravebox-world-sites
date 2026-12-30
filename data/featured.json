@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:05:30Z",
+  "updated_at": "2026-12-30T05:29:39Z",
   "slot_hours": 168,
   "slot_idx": 9,
   "week": 10,
@@ -108,11 +108,13 @@
     }
   },
   "featured_recipe": {
-    "cuisine": "American",
-    "image_url": "https://i0.wp.com/smittenkitchen.com/wp-content/uploads/2026/06/strawberry-chiffon-shortcake-perfected-19-scaled.jpg?fit=640%2C427&amp;quality=89&amp;ssl=1",
-    "recipe_url": "https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfected/",
-    "site_name": "Smitten Kitchen",
-    "title": "strawberry chiffon shortcake, perfected",
-    "url": "https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfected/"
+    "title": "Lemon Roasted Potatoes",
+    "url": "https://www.101cookbooks.com/lemon-roasted-potatoes/",
+    "recipe_url": "https://www.101cookbooks.com/lemon-roasted-potatoes/",
+    "image_url": "https://images.101cookbooks.com/LEMON-ROASTED-POTATOES-h.jpg?w=680",
+    "site_name": "101 Cookbooks",
+    "site_url": "https://www.101cookbooks.com",
+    "cuisine": "Vegetarian",
+    "published_at": "Thu, 08 Oct 2026 17:30:40 +0000"
   }
 }
