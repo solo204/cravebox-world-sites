@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:05:16Z",
+  "updated_at": "2026-12-31T05:31:33Z",
   "slot_hours": 168,
   "slot_idx": 9,
   "week": 10,
@@ -108,13 +108,13 @@
     }
   },
   "featured_recipe": {
-    "title": "Lemon Roasted Potatoes",
-    "url": "https://www.101cookbooks.com/lemon-roasted-potatoes/",
-    "recipe_url": "https://www.101cookbooks.com/lemon-roasted-potatoes/",
-    "image_url": "https://images.101cookbooks.com/LEMON-ROASTED-POTATOES-h.jpg?w=680",
-    "site_name": "101 Cookbooks",
-    "site_url": "https://www.101cookbooks.com",
-    "cuisine": "Vegetarian",
-    "published_at": "Thu, 08 Oct 2026 17:30:40 +0000"
+    "cuisine": "Italian",
+    "image_url": "https://anitalianinmykitchen.com/wp-content/uploads/2026/09/tiramisu-crostata-1-of-1-683x1024.jpg",
+    "published_at": "Thu, 08 Oct 2026 11:52:15 +0000",
+    "recipe_url": "https://anitalianinmykitchen.com/tiramisu-crostata/",
+    "site_name": "An Italian in My Kitchen",
+    "site_url": "https://www.anitalianinmykitchen.com",
+    "title": "Tiramisu Crostata",
+    "url": "https://anitalianinmykitchen.com/tiramisu-crostata/"
   }
 }
