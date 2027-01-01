@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:52:40Z",
+  "updated_at": "2027-01-01T08:05:29Z",
   "slot_hours": 168,
   "slot_idx": 9,
   "week": 10,
@@ -29,13 +29,12 @@
       "rss_url": "https://www.101cookbooks.com/feed/"
     },
     {
-      "name": "Pardon Your French",
-      "url": "https://www.pardonyourfrench.com",
-      "cuisine": "French",
-      "tagline": "Classic French home cooking, made approachable.",
-      "image_url": "https://i0.wp.com/www.pardonyourfrench.com/wp-content/uploads/2026/09/traditional-tartiflette-recipe-11.jpg?fit=801%2C1200&ssl=1",
-      "rss_url": "https://www.pardonyourfrench.com/feed/",
-      "sites": []
+      "name": "An Italian in My Kitchen",
+      "url": "https://www.anitalianinmykitchen.com",
+      "cuisine": "Italian",
+      "tagline": "Authentic Italian recipes from a Roman cook.",
+      "image_url": "https://anitalianinmykitchen.com/wp-content/uploads/2026/09/tiramisu-crostata-1-of-1-683x1024.jpg",
+      "rss_url": "https://www.anitalianinmykitchen.com/feed/"
     }
   ],
   "featured_recipes": {
@@ -117,8 +116,5 @@
     "site_url": "https://www.feastingathome.com",
     "cuisine": "Global",
     "published_at": "Thu, 01 Oct 2026 23:34:08 +0000"
-  },
-  "fallbacks": [
-    "site:An Italian in My Kitchen→Pardon Your French"
-  ]
+  }
 }
