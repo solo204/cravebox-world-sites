@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:05:14Z",
+  "updated_at": "2027-01-01T05:52:40Z",
   "slot_hours": 168,
   "slot_idx": 9,
   "week": 10,
@@ -29,12 +29,13 @@
       "rss_url": "https://www.101cookbooks.com/feed/"
     },
     {
-      "name": "An Italian in My Kitchen",
-      "url": "https://www.anitalianinmykitchen.com",
-      "cuisine": "Italian",
-      "tagline": "Authentic Italian recipes from a Roman cook.",
-      "image_url": "https://anitalianinmykitchen.com/wp-content/uploads/2026/09/tiramisu-crostata-1-of-1-683x1024.jpg",
-      "rss_url": "https://www.anitalianinmykitchen.com/feed/"
+      "name": "Pardon Your French",
+      "url": "https://www.pardonyourfrench.com",
+      "cuisine": "French",
+      "tagline": "Classic French home cooking, made approachable.",
+      "image_url": "https://i0.wp.com/www.pardonyourfrench.com/wp-content/uploads/2026/09/traditional-tartiflette-recipe-11.jpg?fit=801%2C1200&ssl=1",
+      "rss_url": "https://www.pardonyourfrench.com/feed/",
+      "sites": []
     }
   ],
   "featured_recipes": {
@@ -108,13 +109,16 @@
     }
   },
   "featured_recipe": {
-    "cuisine": "Italian",
-    "image_url": "https://anitalianinmykitchen.com/wp-content/uploads/2026/09/tiramisu-crostata-1-of-1-683x1024.jpg",
-    "published_at": "Thu, 08 Oct 2026 11:52:15 +0000",
-    "recipe_url": "https://anitalianinmykitchen.com/tiramisu-crostata/",
-    "site_name": "An Italian in My Kitchen",
-    "site_url": "https://www.anitalianinmykitchen.com",
-    "title": "Tiramisu Crostata",
-    "url": "https://anitalianinmykitchen.com/tiramisu-crostata/"
-  }
+    "title": "Chickpea Cacciatore",
+    "url": "https://www.feastingathome.com/chickpea-cacciatore/",
+    "recipe_url": "https://www.feastingathome.com/chickpea-cacciatore/",
+    "image_url": "https://www.feastingathome.com/wp-content/uploads/2026/09/Chickpea-cacciatore-11-768x1152.jpg",
+    "site_name": "Feasting at Home",
+    "site_url": "https://www.feastingathome.com",
+    "cuisine": "Global",
+    "published_at": "Thu, 01 Oct 2026 23:34:08 +0000"
+  },
+  "fallbacks": [
+    "site:An Italian in My Kitchen→Pardon Your French"
+  ]
 }
