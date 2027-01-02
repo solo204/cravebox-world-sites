@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:05:29Z",
+  "updated_at": "2027-01-02T05:20:16Z",
   "slot_hours": 168,
   "slot_idx": 9,
   "week": 10,
@@ -108,13 +108,13 @@
     }
   },
   "featured_recipe": {
-    "title": "Chickpea Cacciatore",
-    "url": "https://www.feastingathome.com/chickpea-cacciatore/",
-    "recipe_url": "https://www.feastingathome.com/chickpea-cacciatore/",
-    "image_url": "https://www.feastingathome.com/wp-content/uploads/2026/09/Chickpea-cacciatore-11-768x1152.jpg",
-    "site_name": "Feasting at Home",
-    "site_url": "https://www.feastingathome.com",
-    "cuisine": "Global",
-    "published_at": "Thu, 01 Oct 2026 23:34:08 +0000"
+    "cuisine": "Vegan",
+    "image_url": "https://ohsheglows.com/wp-content/uploads/2013/04/springsaladvegan-3637.jpg",
+    "published_at": "Tue, 16 Apr 2024 17:04:28 +0000",
+    "recipe_url": "https://ohsheglows.com/warm-spring-salad/",
+    "site_name": "Oh She Glows",
+    "site_url": "https://ohsheglows.com",
+    "title": "Warm Spring Salad",
+    "url": "https://ohsheglows.com/warm-spring-salad/"
   }
 }
